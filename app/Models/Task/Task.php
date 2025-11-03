@@ -41,9 +41,6 @@ class Task extends Model
         return $this->belongsTo(User::class);
     }
 
-    /**
-     * @param Builder<Task> $query
-     */
     public function scopeAccessibleBy(Builder $query, User $user): Builder
     {
         if ($user->isAdmin()) {
@@ -53,9 +50,6 @@ class Task extends Model
         return $query->where('user_id', $user->id);
     }
 
-    /**
-     * @param Builder<Task> $query
-     */
     public function scopeByStatus(Builder $query, ?string $status): Builder
     {
         if ($status !== null) {
