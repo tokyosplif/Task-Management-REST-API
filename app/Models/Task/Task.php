@@ -8,17 +8,6 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
-/**
- * @property int $id
- * @property string $title
- * @property string|null $description
- * @property string $status
- * @property int $user_id
- * @property \Carbon\Carbon $created_at
- * @property \Carbon\Carbon $updated_at
- * @method static Builder accessibleBy(User $user)
- * @method static Builder byStatus(?string $status)
- */
 class Task extends Model
 {
     use HasFactory;
