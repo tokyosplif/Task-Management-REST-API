@@ -23,6 +23,36 @@ Homestead.json
 Homestead.yaml
 Thumbs.db
 
-# Project exclude paths
 /storage/app/
 /storage/framework/
+/storage/logs/
+
+_ide_helper.php
+_ide_helper_models.php
+.phpstorm.meta.php
+
+package-lock.json
+
+/coverage/
+/.phpunit.cache/
+
+/public/js/
+/public/css/
+mix-manifest.json
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+.DS_Store?
+ehthumbs.db
+Icon?
+
+*.bak
+*.backup
+
+*.sqlite
+*.sqlite3
+database.sqlite
