@@ -27,23 +27,12 @@ class JwtService
         }
     }
 
-    public function getUserFromToken(string $token): ?User
-    {
-        try {
-            /** @phpstan-ignore-next-line */
-            return JWTAuth::setToken($token)->authenticate();
-        } catch (\Throwable $e) {
-            return null;
-        }
-    }
-
     public function invalidateToken(string $token): void
     {
         try {
             /** @phpstan-ignore-next-line */
             JWTAuth::setToken($token)->invalidate();
         } catch (\Throwable $e) {
-            // swallow
         }
     }
 }
